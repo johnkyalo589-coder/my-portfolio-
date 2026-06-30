@@ -1,0 +1,283 @@
+/* --- NEW: Official Ribbon --- */
+.official-ribbon {
+    background: var(--accent);
+    color: var(--primary);
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--primary);
+}
+.official-ribbon i {
+    font-style: normal;
+    display: inline-block;
+    margin: 0 10px;
+}
+
+/* --- NEW: Breadcrumbs (Enterprise Nav) --- */
+.breadcrumb {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #eee;
+}
+.breadcrumb a {
+    color: var(--primary);
+    text-decoration: none;
+}
+.breadcrumb a:hover {
+    color: var(--accent);
+}
+
+/* --- NEW: Legal Footer Grid --- */
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem 3rem;
+    margin-bottom: 1rem;
+}
+.footer-grid a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: 0.3s;
+    border-bottom: 1px solid transparent;
+}
+.footer-grid a:hover {
+    color: var(--accent);
+    border-bottom: 1px solid var(--accent);
+}
+
+/* --- NEW: Cookie Consent Banner --- */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--primary);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    z-index: 9999;
+    border-top: 3px solid var(--accent);
+    transform: translateY(100%);
+    transition: transform 0.5s ease;
+}
+.cookie-banner.show {
+    transform: translateY(0%);
+}
+.cookie-banner p {
+    font-size: 0.9rem;
+    margin: 0;
+    flex: 1;
+    min-width: 200px;
+}
+.cookie-banner .btn-accept {
+    background: var(--accent);
+    color: var(--primary);
+    border: none;
+    padding: 0.5rem 2rem;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.cookie-banner .btn-accept:hover {
+    background: white;
+}/* --- NEW: Official Ribbon --- */
+.official-ribbon {
+    background: var(--accent);
+    color: var(--primary);
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--primary);
+}
+.official-ribbon i {
+    font-style: normal;
+    display: inline-block;
+    margin: 0 10px;
+}
+
+/* --- NEW: Breadcrumbs (Enterprise Nav) --- */
+.breadcrumb {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #eee;
+}
+.breadcrumb a {
+    color: var(--primary);
+    text-decoration: none;
+}
+.breadcrumb a:hover {
+    color: var(--accent);
+}
+
+/* --- NEW: Legal Footer Grid --- */
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem 3rem;
+    margin-bottom: 1rem;
+}
+.footer-grid a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: 0.3s;
+    border-bottom: 1px solid transparent;
+}
+.footer-grid a:hover {
+    color: var(--accent);
+    border-bottom: 1px solid var(--accent);
+}
+
+/* --- NEW: Cookie Consent Banner --- */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--primary);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    z-index: 9999;
+    border-top: 3px solid var(--accent);
+    transform: translateY(100%);
+    transition: transform 0.5s ease;
+}
+.cookie-banner.show {
+    transform: translateY(0%);
+}
+.cookie-banner p {
+    font-size: 0.9rem;
+    margin: 0;
+    flex: 1;
+    min-width: 200px;
+}
+.cookie-banner .btn-accept {
+    background: var(--accent);
+    color: var(--primary);
+    border: none;
+    padding: 0.5rem 2rem;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.cookie-banner .btn-accept:hover {
+    background: white;
+}/* --- NEW: Official Ribbon --- */
+.official-ribbon {
+    background: var(--accent);
+    color: var(--primary);
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--primary);
+}
+.official-ribbon i {
+    font-style: normal;
+    display: inline-block;
+    margin: 0 10px;
+}
+
+/* --- NEW: Breadcrumbs (Enterprise Nav) --- */
+.breadcrumb {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #eee;
+}
+.breadcrumb a {
+    color: var(--primary);
+    text-decoration: none;
+}
+.breadcrumb a:hover {
+    color: var(--accent);
+}
+
+/* --- NEW: Legal Footer Grid --- */
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem 3rem;
+    margin-bottom: 1rem;
+}
+.footer-grid a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: 0.3s;
+    border-bottom: 1px solid transparent;
+}
+.footer-grid a:hover {
+    color: var(--accent);
+    border-bottom: 1px solid var(--accent);
+}
+
+/* --- NEW: Cookie Consent Banner --- */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--primary);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    z-index: 9999;
+    border-top: 3px solid var(--accent);
+    transform: translateY(100%);
+    transition: transform 0.5s ease;
+}
+.cookie-banner.show {
+    transform: translateY(0%);
+}
+.cookie-banner p {
+    font-size: 0.9rem;
+    margin: 0;
+    flex: 1;
+    min-width: 200px;
+}
+.cookie-banner .btn-accept {
+    background: var(--accent);
+    color: var(--primary);
+    border: none;
+    padding: 0.5rem 2rem;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.cookie-banner .btn-accept:hover {
+    background: white;
+}
